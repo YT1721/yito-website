@@ -228,6 +228,7 @@ export default function ScrollWorldHero({
           <h1>{hero.title}</h1>
           <p className="hero-subtitle">{hero.subtitle}</p>
           <p className="hero-positioning">{hero.positioning}</p>
+          {hero.tagline ? <p className="hero-tagline">{hero.tagline}</p> : null}
           <p className="hero-description">{hero.statement}</p>
           <p className="hero-note">{hero.description}</p>
           <div className="hero-tags">
@@ -297,6 +298,7 @@ function StaticHeroFallback({
         <h1>{hero.title}</h1>
         <p className="hero-subtitle">{hero.subtitle}</p>
         <p className="hero-positioning">{hero.positioning}</p>
+        {hero.tagline ? <p className="hero-tagline">{hero.tagline}</p> : null}
         <p className="hero-description">{hero.statement}</p>
         <p className="hero-note">{hero.description}</p>
         <div className="hero-tags">

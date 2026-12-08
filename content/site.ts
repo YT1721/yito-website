@@ -22,6 +22,7 @@ export type HeroContentData = {
   title: string;
   subtitle: string;
   positioning: string;
+  tagline: string;
   statement: string;
   description: string;
   primaryCta: string;
@@ -119,6 +120,7 @@ export const siteContent = {
     title: "YITO",
     subtitle: "AI-Native Commercial Visual Studio",
     positioning: "AI 原生商业视觉工作室",
+    tagline: "品质和速度都在",
     statement: "用 AI 技术，为品牌低成本制作电影级商业视觉内容。",
     description:
       "YITO 结合 AI 生成技术、电影化视觉语言与商业品牌策略，为品牌提供广告片、企业宣传片、商业短片、概念视觉与社媒内容生产服务。",

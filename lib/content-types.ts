@@ -18,6 +18,7 @@ export type HeroContent = {
   title: string;
   subtitle: string;
   positioning?: string;
+  tagline?: string;
   description?: string;
   note?: string;
   primaryCta: string;

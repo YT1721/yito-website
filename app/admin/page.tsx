@@ -311,6 +311,13 @@ export default function AdminPage() {
                   update((d) => void (d.hero.positioning = value))
                 }
               />
+              <Field
+                label="首页大字标语"
+                value={content.hero.tagline ?? ""}
+                onChange={(value) =>
+                  update((d) => void (d.hero.tagline = value))
+                }
+              />
               <TextArea
                 label="首页主文案"
                 value={content.hero.description ?? ""}

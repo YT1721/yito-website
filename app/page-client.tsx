@@ -131,6 +131,11 @@ export default function HomeClient({
             <motion.p variants={fadeUp} className="hero-positioning">
               {content.hero.positioning}
             </motion.p>
+            {content.hero.tagline ? (
+              <motion.p variants={fadeUp} className="hero-tagline">
+                {content.hero.tagline}
+              </motion.p>
+            ) : null}
             <motion.p variants={fadeUp} className="hero-description">
               {content.hero.statement}
             </motion.p>

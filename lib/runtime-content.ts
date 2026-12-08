@@ -62,6 +62,7 @@ export function adaptEditableContent(content: SiteContent): SiteContentData {
       subtitle: content.hero?.subtitle || defaultSiteContent.hero.subtitle,
       positioning:
         content.hero?.positioning || defaultSiteContent.hero.positioning,
+      tagline: content.hero?.tagline ?? defaultSiteContent.hero.tagline,
       statement: content.hero?.description || defaultSiteContent.hero.statement,
       description: content.hero?.note || defaultSiteContent.hero.description,
       primaryCta:
