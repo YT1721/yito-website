@@ -76,7 +76,7 @@ export default async function RootLayout({
             <span>{footer.credit}</span>
             <a
               href="https://beian.mps.gov.cn/#/query/webSearch?code=11010502061257"
-              rel="noreferrer"
+              rel="noopener noreferrer"
               target="_blank"
             >
               <Image
@@ -87,6 +87,13 @@ export default async function RootLayout({
                 aria-hidden="true"
               />
               <span>京公网安备11010502061257号</span>
+            </a>
+            <a
+              href="https://beian.miit.gov.cn/"
+              rel="noopener"
+              target="_blank"
+            >
+              京ICP备2026033196号-1
             </a>
           </div>
         </footer>

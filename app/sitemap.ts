@@ -3,6 +3,9 @@ import { readRuntimeWorks } from "../lib/runtime-content";
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://yito-visual.com";
 
+// 新专题页尚未发布。打开前必须先有可访问的 200 页面，再改为 true，并重新提交 sitemap。
+const INCLUDE_AI_TVC_PAGES = false;
+
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const now = new Date();
   const works = await readRuntimeWorks();
@@ -26,5 +29,21 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       changeFrequency: "monthly" as const,
       priority: work.featured ? 0.85 : 0.7,
     })),
+    ...(INCLUDE_AI_TVC_PAGES
+      ? [
+          {
+            url: `${siteUrl}/ai-tvc`,
+            lastModified: now,
+            changeFrequency: "monthly" as const,
+            priority: 0.8,
+          },
+          {
+            url: `${siteUrl}/en/ai-tvc`,
+            lastModified: now,
+            changeFrequency: "monthly" as const,
+            priority: 0.7,
+          },
+        ]
+      : []),
   ];
 }

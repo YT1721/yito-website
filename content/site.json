@@ -4,9 +4,9 @@
     "title": "YITO",
     "subtitle": "AI-Native Commercial Visual Studio",
     "positioning": "AI 原生商业视觉工作室",
-    "tagline": "品质和速度都在",
-    "description": "用 AI 技术，为品牌低成本制作电影级商业视觉内容。",
-    "note": "YITO 结合 AI 生成技术、电影化视觉语言与商业品牌策略，为品牌提供广告片、企业宣传片、商业短片、概念视觉与社媒内容生产服务。",
+    "tagline": "AI 做商业片，品质和速度都在。",
+    "description": "用 AI 工作流，为品牌快速制作高质感商业片。",
+    "note": "YITO 结合 AI 生成技术、导演式镜头语言与商业品牌策略，为品牌提供广告片、企业宣传片、商业短片、概念视觉与社媒内容生产服务。",
     "primaryCta": "查看案例",
     "secondaryCta": "联系合作",
     "tags": [
@@ -34,7 +34,7 @@
         "no": "01",
         "title": "YITO Commercial Visual",
         "subtitle": "AI 原生商业视觉工作室",
-        "body": "进入 YITO 的电影化商业视觉世界，从品牌主张到最终交付形成连续体验。",
+        "body": "进入 YITO 的 AI 商业视觉世界，从品牌主张到最终交付形成连续体验。",
         "poster": "/images/scroll-world/generated/01-yito-portal.png"
       },
       {
@@ -88,11 +88,11 @@
     "no": "02",
     "title": "About YITO",
     "subtitle": "关于 YITO",
-    "body": "YITO 是一家 AI 原生商业视觉工作室。\n\n我们从传统商业设计经验出发，结合 AI 生成技术、电影化镜头语言与品牌策略，为企业提供更高效、更灵活、更具视觉质感的新一代内容制作方案。\n\n我们不只是生成画面，而是围绕品牌目标、产品卖点和传播场景，完成从创意、脚本、分镜、AI 视觉生成到视频制作的完整商业内容交付。",
+    "body": "YITO 是一家 AI 原生商业视觉工作室。\n\n我们从品牌策略出发，用 AI 生成技术加快制作，以导演式镜头语言把控画面质感。\n\n我们不只是生成画面，而是围绕品牌目标、产品卖点和传播场景，完成从创意、脚本、分镜、AI 视觉生成到视频制作的完整商业内容交付。",
     "capabilities": [
       "AI 原生\n用 AI 提升视觉生产效率",
       "商业设计经验\n具备品牌、包装、营销视觉与项目交付经验",
-      "电影级质感\n以导演思维处理镜头、光影、构图与节奏",
+      "导演式质感\n以导演思维处理镜头、光影、构图与节奏",
       "完整交付\n从创意到成片，不止是单张 AI 图片"
     ],
     "statement": "AI 是工具，专业判断才是价值。",
@@ -777,7 +777,7 @@
         "title": "快洗洗衣液45s-种草小视频",
         "embedUrl": ""
       },
-      "featured": false,
+      "featured": true,
       "homepageOrder": 11,
       "serviceIds": [],
       "serviceRanks": {}
@@ -995,8 +995,8 @@
       },
       "featured": false,
       "homepageOrder": 15,
-      "serviceIds": [],
-      "serviceRanks": {}
+      "serviceIds": ["ai-brand-film"],
+      "serviceRanks": {"ai-brand-film": 3}
     },
     {
       "no": "16",
@@ -1824,12 +1824,10 @@
         "title": "APOLLO",
         "embedUrl": ""
       },
-      "featured": true,
+      "featured": false,
       "homepageOrder": 30,
-      "serviceIds": ["ai-brand-film"],
-      "serviceRanks": {
-        "ai-brand-film": 3
-      },
+      "serviceIds": [],
+      "serviceRanks": {},
       "homeBackground": "/images/works/home-bg/apollo.jpg"
     },
     {
@@ -3004,8 +3002,8 @@
       "category": "品牌种草短片",
       "industry": "营养保健",
       "year": "2026",
-      "summary": "面向职场人群的能量补充短片：键盘、外带咖啡、工位三个画面交替，产品讲「B 族维生素 辅助能量代谢」，再用悬浮产品与营养元素图标把卖点视觉化。",
-      "description": "面向职场人群的能量补充短片：键盘、外带咖啡、工位三个画面交替，产品讲「B 族维生素 辅助能量代谢」，再用悬浮产品与营养元素图标把卖点视觉化。",
+      "summary": "面向职场人群的能量补充短片：键盘、外带咖啡、办公桌三个画面交替，产品讲「B 族维生素 辅助能量代谢」，再用悬浮产品与营养元素图标把卖点视觉化。",
+      "description": "面向职场人群的能量补充短片：键盘、外带咖啡、办公桌三个画面交替，产品讲「B 族维生素 辅助能量代谢」，再用悬浮产品与营养元素图标把卖点视觉化。",
       "tags": [
         "AI Video",
         "Health Supplement",
@@ -3119,8 +3117,8 @@
       "category": "品牌种草短片",
       "industry": "营养保健",
       "year": "2026",
-      "summary": "办公室 vlog 视角：桌上摆着早餐和咖啡，字幕打「早饭」，女生拿起善存瓶对着镜头说话，再回到工位继续工作，把补剂放进真实的上班节奏里。",
-      "description": "办公室 vlog 视角：桌上摆着早餐和咖啡，字幕打「早饭」，女生拿起善存瓶对着镜头说话，再回到工位继续工作，把补剂放进真实的上班节奏里。",
+      "summary": "办公室 vlog 视角：桌上摆着早餐和咖啡，字幕打「早饭」，女生拿起善存瓶对着镜头说话，再回到办公桌继续工作，把补剂放进真实的上班节奏里。",
+      "description": "办公室 vlog 视角：桌上摆着早餐和咖啡，字幕打「早饭」，女生拿起善存瓶对着镜头说话，再回到办公桌继续工作，把补剂放进真实的上班节奏里。",
       "tags": ["AI Video", "Health Supplement", "Vlog Style", "Office"],
       "meta": ["品牌种草短片"],
       "cover": "/images/works/imports/centrum-series-04/cover.jpg",
@@ -3445,7 +3443,7 @@
       "industry": "健康科技 / 医疗",
       "year": "2020",
       "summary": "松果健康（SUNGO HEALTH）品牌视觉系统：以「松果」几何切面构成的盾形标识，配青绿主色，延展到包装、智能穿戴、办公物料与展陈。",
-      "description": "健康科技品牌最怕两件事：像药，或者像保健品。我们用几何切面的松果做成盾形标识，既保留「守护」的语义，又靠切片结构带出科技感；青绿主色在货架和屏幕上都有足够的辨识度，配套的包装、手环、工位物料保持同一套秩序。",
+      "description": "健康科技品牌的视觉，要避开两种常见的误读：医疗器械的冷感和保健品的廉价感。我们用几何切面的松果做成盾形标识，既保留「守护」的语义，又靠切片结构带出科技感；青绿主色在货架和屏幕上都有足够的辨识度，配套的包装、手环、办公场景物料保持同一套秩序。",
       "tags": ["Health Tech", "Identity System", "Packaging", "Wearable"],
       "meta": [
         "类型  品牌识别 / 产品视觉",
@@ -3595,7 +3593,7 @@
     "no": "05",
     "title": "AI Studio System",
     "subtitle": "AI 商业视觉生产系统",
-    "body": "YITO 正在构建面向一人工作室的 AI 商业视觉生产系统，将创意策略、分镜设计、提示词工程、AI 静帧、AI 视频和后期制作整合为稳定流程。\n\n这套系统让我们可以更快完成视觉测试，更灵活地探索创意方向，并在有限预算内提供更高质量的商业视觉内容。",
+    "body": "YITO 正在构建面向一人工作室的 AI 商业视觉生产系统，将创意策略、分镜设计、提示词工程、AI 静帧、AI 视频和后期制作整合为稳定流程。\n\n这套系统让我们可以更快完成视觉测试，更灵活地探索创意方向，在保证品质的前提下更快交付商业视觉内容。",
     "items": [
       "AI 创意方向生成",
       "AI 分镜脚本设计",
@@ -3652,21 +3650,21 @@
     "no": "07",
     "title": "Why Choose YITO",
     "subtitle": "为什么选择 YITO",
-    "intro": "AI 能降低制作门槛，但真正决定作品价值的，依然是审美、策略、镜头语言与商业判断。",
+    "intro": "AI 能加快创意验证，但真正决定作品价值的，依然是审美、策略、镜头语言与商业判断。",
     "items": [
       {
         "title": "商业设计经验",
-        "text": "YITO 拥有品牌设计、包装设计、营销视觉与商业内容制作经验，不只是生成画面，更理解品牌需要什么。",
+        "text": "YITO 覆盖品牌设计、包装设计、营销视觉与商业内容制作，不只是生成画面，更理解品牌需要什么。",
         "icon": "badge"
       },
       {
-        "title": "电影化视觉表达",
+        "title": "导演式视觉表达",
         "text": "我们以导演思维处理镜头、构图、光影、情绪与节奏，让 AI 内容更接近商业影像。",
         "icon": "clapperboard"
       },
       {
-        "title": "更高效率与更低成本",
-        "text": "AI 让创意验证、视觉生成和内容制作更高效，帮助品牌以更灵活的预算完成高质感内容生产。",
+        "title": "品质与速度兼得",
+        "text": "AI 工作流加快创意验证与内容制作，导演式流程把控每个镜头，让 AI 片既有品质，也出得快。",
         "icon": "gauge"
       },
       {
@@ -3749,7 +3747,7 @@
   },
   "meta": {
     "title": "YITO｜AI-Native Commercial Visual Studio",
-    "description": "YITO 是一家 AI 原生商业视觉工作室，专注 AI 品牌广告片、企业宣传片、商业短片、电影级视觉与品牌内容创作。",
+    "description": "YITO 是一家 AI 原生商业视觉工作室，专注 AI 品牌广告片、企业宣传片、商业短片与高质感品牌内容创作。",
     "keywords": [
       "AI商业视觉",
       "AI广告片",
@@ -3765,7 +3763,7 @@
     ],
     "openGraph": {
       "title": "YITO｜AI-Native Commercial Visual Studio",
-      "description": "用 AI 技术，为品牌低成本制作电影级商业视觉内容。",
+      "description": "AI 做商业片，品质和速度都在。｜YITO AI 原生商业视觉工作室",
       "siteName": "YITO Visual",
       "locale": "zh_CN",
       "type": "website",
