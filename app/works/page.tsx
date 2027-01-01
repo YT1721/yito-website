@@ -9,15 +9,37 @@ import { readRuntimeWorks } from "../../lib/runtime-content";
 
 export const dynamic = "force-dynamic";
 
+const worksTitle = `${worksPageContent.title} / ${worksPageContent.subtitle}`;
+const worksUrl = "/works";
+const worksOgImage = siteContent.meta.openGraph.image;
+
 export const metadata: Metadata = {
-  title: `${worksPageContent.title} / ${worksPageContent.subtitle}`,
+  title: worksTitle,
   description: worksPageContent.description,
+  alternates: {
+    canonical: worksUrl,
+  },
   openGraph: {
-    title: `${worksPageContent.title} / ${worksPageContent.subtitle} | YITO`,
+    title: `${worksTitle} | YITO`,
     description: worksPageContent.description,
+    url: worksUrl,
     siteName: siteContent.meta.openGraph.siteName,
     locale: siteContent.meta.openGraph.locale,
     type: "website",
+    images: [
+      {
+        url: worksOgImage,
+        width: 1200,
+        height: 630,
+        alt: worksTitle,
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `${worksTitle} | YITO`,
+    description: worksPageContent.description,
+    images: [worksOgImage],
   },
 };
 
